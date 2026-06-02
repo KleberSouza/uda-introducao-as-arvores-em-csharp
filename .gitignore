@@ -1,0 +1,27 @@
+# Artefatos de build .NET (não versionados — gerados automaticamente)
+bin/
+obj/
+
+# Configurações locais de IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs e temporários
+*.log
+*.tmp
+*.cache
+
+# Pacotes NuGet restaurados localmente
+packages/
+*.nupkg
+
+# Cobertura de código
+coverage/
+*.coveragexml
+TestResults/
+
+# Macros do sistema operacional
+.DS_Store
+Thumbs.db
